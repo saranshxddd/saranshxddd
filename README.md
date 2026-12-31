@@ -60,43 +60,6 @@ I test questions such as:
 
 The aim is to turn scattered AI mistakes into clear, evidence-backed reports that small stores can actually act on.
 
----
-
-## 🚧 Project in preparation: AI Answer QA Dashboard
-
-A web dashboard to organise and analyse AI shopping-answer tests.
-
-### Planned features
-
-- Store and AI-assistant test records
-- Screenshot evidence uploads
-- Correct/wrong verdicts
-- Error categories and severity scoring
-- Dashboard analytics by store, assistant and error type
-- Search and filters for previous tests
-- Clean PDF or shareable reports for stores
-
-### Planned stack
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-> Status: planned and scoped; build starting in 2027.
-
----
-
-## 📚 Coursework
-
-| Subject | Focus |
-|---|---|
-| **Database Systems** | Relational modelling, SQL and database design |
-| **Design and Analysis of Algorithms** | Problem solving, complexity and algorithm design |
-| **Introduction to Artificial Intelligence** | AI concepts, search and intelligent systems |
-| **Operating Systems** | Processes, memory, scheduling and system behaviour |
-| **Probability and Optimization** | Mathematical modelling and optimisation |
-| **Object Oriented Software Development** | Designing and building maintainable software |
 
 ---
 
@@ -111,28 +74,6 @@ A web dashboard to organise and analyse AI shopping-answer tests.
 
 ---
 
-## 🎯 2027 roadmap
-
-- [x] Set up GitHub profile
-- [ ] Complete LinkedIn profile and one-page resume
-- [ ] Build and deploy the AI Answer QA Dashboard MVP
-- [ ] Add coursework and lab projects to GitHub
-- [ ] Apply consistently for Summer 2027 internships
-- [ ] Publish project demos and write-ups
-- [ ] Keep improving DSA, databases and web development
-
----
-
-## 📊 GitHub activity
-
-<div align="center">
-
-![Saransh's GitHub stats](https://github-readme-stats.vercel.app/api?username=saranshxddd&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub streak](https://streak-stats.demolab.com?user=saranshxddd&theme=tokyonight&hide_border=true)
-
-</div>
-
 ---
 
 ## 🤝 Looking for
@@ -143,13 +84,3 @@ A web dashboard to organise and analyse AI shopping-answer tests.
 - AI / AI evaluation
 - QA and testing
 - Product engineering
-
-I'm especially interested in teams where I can learn quickly, work on real users' problems and contribute through careful testing, documentation and software development.
-
-<div align="center">
-
-### Thanks for visiting my profile
-
-*Building in public, one project at a time.*
-
-</div>
