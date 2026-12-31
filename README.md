@@ -74,13 +74,5 @@ The aim is to turn scattered AI mistakes into clear, evidence-backed reports tha
 
 ---
 
----
 
-## 🤝 Looking for
 
-**Summer 2027 internship opportunities** in:
-
-- Software development
-- AI / AI evaluation
-- QA and testing
-- Product engineering
