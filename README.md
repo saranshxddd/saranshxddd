@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Saransh Sharma
 
-<!--
-**saranshxddd/saranshxddd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a B.Tech student in the School of Computer Engineering at Manipal Institute of Technology, Bengaluru.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI mystery-shopper QA:** testing what AI assistants tell shoppers about small online stores and documenting errors in pricing, stock, sizing, delivery and returns.
+- **AI Answer QA Dashboard:** preparing a project to organise AI test evidence, screenshots, error categories, severity scores and shareable reports.
+
+## Coursework
+
+Database Systems · Design and Analysis of Algorithms · Introduction to Artificial Intelligence · Operating Systems · Probability and Optimization · Object Oriented Software Development
+
+## Interests
+
+AI evaluation · Databases · Web development · Software testing · Product thinking
+
+## Looking for
+
+Summer 2027 internship opportunities in software development, AI, QA or product engineering.
